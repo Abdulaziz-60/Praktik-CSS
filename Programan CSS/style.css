@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #1e1212;
+    color: #1e293b;
+}
+
+h2, h3 {
+    color: #0f766e;
+    text-align: center;
+    font-size: 24px;
+}
+
+.intro {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#penting {
+    color: red;
+    font-weight: bold;
+}
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.peringatan {
+    color: red;
+    font-weight: bold;
+}
